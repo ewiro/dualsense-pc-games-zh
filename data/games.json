@@ -1,6 +1,6 @@
 {
   "schemaVersion": 8,
-  "fetchedAt": "2026-10-27T23:00:20.336Z",
+  "fetchedAt": "2026-11-04T00:01:53.904Z",
   "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_DualSense",
   "selection": {
     "rule": "adaptiveTriggers OR hapticFeedback",
@@ -118,6 +118,56 @@
       "featureNotes": {
         "adaptiveTriggers": "模式：有线（USB）",
         "hapticFeedback": "仅限有线连接。"
+      },
+      "featureNoteLinks": {}
+    },
+    {
+      "id": "a-quiet-place-the-road-ahead",
+      "title": "A Quiet Place: The Road Ahead",
+      "titleZh": "A Quiet Place: The Road Ahead",
+      "source": "https://www.pcgamingwiki.com/wiki/A_Quiet_Place%3A_The_Road_Ahead",
+      "coverUrl": "https://images.pcgamingwiki.com/a/aa/A_Quiet_Place_The_Road_Ahead_cover.jpg",
+      "steamAppId": "2233120",
+      "stores": [
+        {
+          "name": "Steam",
+          "url": "https://store.steampowered.com/app/2233120/"
+        }
+      ],
+      "developers": [
+        "Stormind Games"
+      ],
+      "publishers": [
+        "Saber Interactive"
+      ],
+      "releaseDates": [
+        "2024-10-17"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "modelStatuses": {
+        "DualSense": "true",
+        "DualSense Edge": "true"
+      },
+      "models": [
+        "DualSense",
+        "DualSense Edge"
+      ],
+      "controllerSupport": "true",
+      "connectionModes": [
+        "Wired",
+        "Wireless (Bluetooth)"
+      ],
+      "playstationPrompts": "true",
+      "motionSensors": "false",
+      "lightBar": "unknown",
+      "adaptiveTriggers": "true",
+      "hapticFeedback": "false",
+      "hdHapticFeedback": "unknown",
+      "controllerSpeaker": "unknown",
+      "featureNotes": {
+        "hapticFeedback": "仅支持普通震动。"
       },
       "featureNoteLinks": {}
     },
@@ -6587,7 +6637,9 @@
         "Gunzilla Games"
       ],
       "publishers": [],
-      "releaseDates": [],
+      "releaseDates": [
+        "2025-07-17"
+      ],
       "platforms": [
         "Windows"
       ],
@@ -6891,6 +6943,57 @@
       "hdHapticFeedback": "unknown",
       "controllerSpeaker": "unknown",
       "featureNotes": {},
+      "featureNoteLinks": {}
+    },
+    {
+      "id": "phantom-blade-zero",
+      "title": "Phantom Blade Zero",
+      "titleZh": "Phantom Blade Zero",
+      "source": "https://www.pcgamingwiki.com/wiki/Phantom_Blade_Zero",
+      "coverUrl": "https://images.pcgamingwiki.com/4/4b/Phantom_Blade_Zero_cover.jpg",
+      "steamAppId": "4115450",
+      "stores": [
+        {
+          "name": "Steam",
+          "url": "https://store.steampowered.com/app/4115450/"
+        },
+        {
+          "name": "Epic",
+          "url": "https://store.epicgames.com/p/phantom-blade-zero-e78a35"
+        }
+      ],
+      "developers": [
+        "S-GAME"
+      ],
+      "publishers": [],
+      "releaseDates": [
+        "2026-10-29"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "modelStatuses": {
+        "DualSense": "true"
+      },
+      "models": [
+        "DualSense"
+      ],
+      "controllerSupport": "true",
+      "connectionModes": [
+        "Wired",
+        "Wireless (Bluetooth)"
+      ],
+      "playstationPrompts": "true",
+      "motionSensors": "unknown",
+      "lightBar": "unknown",
+      "adaptiveTriggers": "true",
+      "hapticFeedback": "true",
+      "hdHapticFeedback": "true",
+      "controllerSpeaker": "true",
+      "featureNotes": {
+        "adaptiveTriggers": "模式：有线",
+        "controllerSpeaker": "英文原文：Music, SFX, Dialogue, Ambient Sound, Controller Speaker Volume sliders. The Weapon Clash Tone/Intensity can be separately adjusted."
+      },
       "featureNoteLinks": {}
     },
     {
