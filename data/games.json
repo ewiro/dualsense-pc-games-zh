@@ -1,6 +1,6 @@
 {
   "schemaVersion": 8,
-  "fetchedAt": "2026-11-18T01:41:32.374Z",
+  "fetchedAt": "2026-11-25T03:05:23.434Z",
   "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_DualSense",
   "selection": {
     "rule": "adaptiveTriggers OR hapticFeedback",
@@ -4392,6 +4392,55 @@
       "featureNoteLinks": {}
     },
     {
+      "id": "godbreakers",
+      "title": "Godbreakers",
+      "titleZh": "Godbreakers",
+      "source": "https://www.pcgamingwiki.com/wiki/Godbreakers",
+      "coverUrl": "https://images.pcgamingwiki.com/b/bd/GODBREAKERS_cover.jpg",
+      "steamAppId": "2687400",
+      "stores": [
+        {
+          "name": "Steam",
+          "url": "https://store.steampowered.com/app/2687400/"
+        },
+        {
+          "name": "Epic",
+          "url": "https://store.epicgames.com/p/godbreakers-dbc2e9"
+        }
+      ],
+      "developers": [
+        "To The Sky"
+      ],
+      "publishers": [
+        "Thunderful Publishing"
+      ],
+      "releaseDates": [
+        "2025-10-23"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "modelStatuses": {
+        "DualSense": "true"
+      },
+      "models": [
+        "DualSense"
+      ],
+      "controllerSupport": "true",
+      "connectionModes": [
+        "Wired"
+      ],
+      "playstationPrompts": "true",
+      "motionSensors": "false",
+      "lightBar": "false",
+      "adaptiveTriggers": "false",
+      "hapticFeedback": "true",
+      "hdHapticFeedback": "unknown",
+      "controllerSpeaker": "unknown",
+      "featureNotes": {},
+      "featureNoteLinks": {}
+    },
+    {
       "id": "grand-theft-auto-v-enhanced",
       "title": "Grand Theft Auto V Enhanced",
       "titleZh": "侠盗猎车手 V 增强版",
@@ -6175,6 +6224,54 @@
       "hdHapticFeedback": "true",
       "controllerSpeaker": "unknown",
       "featureNotes": {},
+      "featureNoteLinks": {}
+    },
+    {
+      "id": "mistfall-hunter",
+      "title": "Mistfall Hunter",
+      "titleZh": "Mistfall Hunter",
+      "source": "https://www.pcgamingwiki.com/wiki/Mistfall_Hunter",
+      "coverUrl": "https://images.pcgamingwiki.com/3/36/Mistfall_Hunter_cover.jpg",
+      "steamAppId": "3282300",
+      "stores": [
+        {
+          "name": "Steam",
+          "url": "https://store.steampowered.com/app/3282300/"
+        }
+      ],
+      "developers": [
+        "Bellring Games"
+      ],
+      "publishers": [
+        "Skystone Games"
+      ],
+      "releaseDates": [
+        "2026-07-30"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "modelStatuses": {
+        "DualSense": "true"
+      },
+      "models": [
+        "DualSense"
+      ],
+      "controllerSupport": "true",
+      "connectionModes": [
+        "Wired",
+        "Wireless (Bluetooth)"
+      ],
+      "playstationPrompts": "true",
+      "motionSensors": "false",
+      "lightBar": "false",
+      "adaptiveTriggers": "false",
+      "hapticFeedback": "true",
+      "hdHapticFeedback": "unknown",
+      "controllerSpeaker": "unknown",
+      "featureNotes": {
+        "hapticFeedback": "英文原文：only some abilities and menu actions"
+      },
       "featureNoteLinks": {}
     },
     {
