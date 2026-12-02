@@ -1,6 +1,6 @@
 {
   "schemaVersion": 8,
-  "fetchedAt": "2026-11-25T03:05:23.434Z",
+  "fetchedAt": "2026-12-02T15:40:55.646Z",
   "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_DualSense",
   "selection": {
     "rule": "adaptiveTriggers OR hapticFeedback",
@@ -5378,7 +5378,8 @@
       ],
       "developers": [
         "TT Games",
-        "Rocksteady Studios"
+        "Rocksteady Studios",
+        "Warner Bros. Games Montreal"
       ],
       "publishers": [
         "Warner Bros. Games"
