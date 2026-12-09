@@ -1,6 +1,6 @@
 {
   "schemaVersion": 8,
-  "fetchedAt": "2026-12-02T15:40:55.646Z",
+  "fetchedAt": "2026-12-09T04:10:03.301Z",
   "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_DualSense",
   "selection": {
     "rule": "adaptiveTriggers OR hapticFeedback",
@@ -267,6 +267,49 @@
         "motionSensors": "英文原文：模式：镜头控制；Motion Sensor Aim can be enabled via Options > Controller > Current Controls presets and select \"Keyboard & Mouse + DualSense / DUALSHOCK 4 + motion sensor aim\"",
         "hapticFeedback": "英文原文：basic rumble"
       },
+      "featureNoteLinks": {}
+    },
+    {
+      "id": "aeterna-lucis",
+      "title": "Aeterna Lucis",
+      "titleZh": "Aeterna Lucis",
+      "source": "https://www.pcgamingwiki.com/wiki/Aeterna_Lucis",
+      "coverUrl": "https://images.pcgamingwiki.com/9/95/Aeterna_Lucis_cover.jpg",
+      "steamAppId": "2710920",
+      "stores": [
+        {
+          "name": "Steam",
+          "url": "https://store.steampowered.com/app/2710920/"
+        }
+      ],
+      "developers": [
+        "Aeternum Game Studios"
+      ],
+      "publishers": [],
+      "releaseDates": [
+        "2026-12-03"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "modelStatuses": {
+        "DualSense": "true"
+      },
+      "models": [
+        "DualSense"
+      ],
+      "controllerSupport": "true",
+      "connectionModes": [
+        "Wired"
+      ],
+      "playstationPrompts": "true",
+      "motionSensors": "false",
+      "lightBar": "unknown",
+      "adaptiveTriggers": "true",
+      "hapticFeedback": "true",
+      "hdHapticFeedback": "true",
+      "controllerSpeaker": "unknown",
+      "featureNotes": {},
       "featureNoteLinks": {}
     },
     {
@@ -6299,10 +6342,12 @@
         "Annapurna Interactive"
       ],
       "releaseDates": [
-        "2026-05-07"
+        "2026-05-07",
+        "2026-10-28"
       ],
       "platforms": [
-        "Windows"
+        "Windows",
+        "OS X"
       ],
       "modelStatuses": {
         "DualSense": "true"
@@ -7332,6 +7377,61 @@
           }
         ]
       }
+    },
+    {
+      "id": "rayman-origins-enhanced-edition",
+      "title": "Rayman Origins: Enhanced Edition",
+      "titleZh": "Rayman Origins: Enhanced Edition",
+      "source": "https://www.pcgamingwiki.com/wiki/Rayman_Origins%3A_Enhanced_Edition",
+      "coverUrl": "https://images.pcgamingwiki.com/b/b9/Rayman_Origins_Enhanced_Edition_Cover.jpg",
+      "steamAppId": "4315530",
+      "stores": [
+        {
+          "name": "Steam",
+          "url": "https://store.steampowered.com/app/4315530/"
+        },
+        {
+          "name": "Epic",
+          "url": "https://store.epicgames.com/p/rayman-legends-retold"
+        }
+      ],
+      "developers": [
+        "Ubisoft Montpellier",
+        "Ubisoft Da Nang",
+        "E-Studio"
+      ],
+      "publishers": [
+        "Ubisoft"
+      ],
+      "releaseDates": [
+        "2026-12-03"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "modelStatuses": {
+        "DualSense": "true"
+      },
+      "models": [
+        "DualSense"
+      ],
+      "controllerSupport": "true",
+      "connectionModes": [
+        "Wireless (Bluetooth)"
+      ],
+      "playstationPrompts": "true",
+      "motionSensors": "false",
+      "lightBar": "true",
+      "adaptiveTriggers": "false",
+      "hapticFeedback": "true",
+      "hdHapticFeedback": "false",
+      "controllerSpeaker": "true",
+      "featureNotes": {
+        "playstationPrompts": "英文原文：DualSense prompts are displayed when using a DualShock 4 controller.",
+        "lightBar": "英文原文：Only player light is used. Light bar remains off.",
+        "controllerSpeaker": "英文原文：Supports controller speaker, used for playing character specific and collectables SFX."
+      },
+      "featureNoteLinks": {}
     },
     {
       "id": "ready-or-not",
