@@ -1,6 +1,6 @@
 {
   "schemaVersion": 8,
-  "fetchedAt": "2026-12-09T04:10:03.301Z",
+  "fetchedAt": "2026-12-16T08:57:07.087Z",
   "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_DualSense",
   "selection": {
     "rule": "adaptiveTriggers OR hapticFeedback",
@@ -265,7 +265,7 @@
       "featureNotes": {
         "playstationPrompts": "英文原文：DualShock 4 prompts only",
         "motionSensors": "英文原文：模式：镜头控制；Motion Sensor Aim can be enabled via Options > Controller > Current Controls presets and select \"Keyboard & Mouse + DualSense / DUALSHOCK 4 + motion sensor aim\"",
-        "hapticFeedback": "英文原文：basic rumble"
+        "hapticFeedback": "基本的震动"
       },
       "featureNoteLinks": {}
     },
@@ -2710,7 +2710,7 @@
       "hdHapticFeedback": "unknown",
       "controllerSpeaker": "unknown",
       "featureNotes": {
-        "hapticFeedback": "英文原文：basic rumble"
+        "hapticFeedback": "基本的震动"
       },
       "featureNoteLinks": {}
     },
@@ -3206,7 +3206,7 @@
       "hdHapticFeedback": "unknown",
       "controllerSpeaker": "unknown",
       "featureNotes": {
-        "lightBar": "英文原文：Static blue",
+        "lightBar": "静态蓝",
         "hapticFeedback": "仅限有线连接。"
       },
       "featureNoteLinks": {}
@@ -10631,7 +10631,7 @@
         "motionSensors": "英文原文：模式：镜头控制；Added in Update 42.",
         "lightBar": "英文原文：Reacts to the damage received.",
         "adaptiveTriggers": "模式：有线（USB）、无线（蓝牙）；在更新 34 中添加。",
-        "hapticFeedback": "英文原文：The game uses regular rumble."
+        "hapticFeedback": "游戏使用常规的震动。"
       },
       "featureNoteLinks": {}
     },
