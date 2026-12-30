@@ -1,6 +1,6 @@
 {
   "schemaVersion": 8,
-  "fetchedAt": "2026-12-22T23:53:50.532Z",
+  "fetchedAt": "2026-12-30T00:50:27.085Z",
   "source": "https://www.pcgamingwiki.com/wiki/List_of_games_that_support_DualSense",
   "selection": {
     "rule": "adaptiveTriggers OR hapticFeedback",
@@ -214,7 +214,7 @@
       "hdHapticFeedback": "unknown",
       "controllerSpeaker": "unknown",
       "featureNotes": {
-        "adaptiveTriggers": "英文原文：Under Gameplay options."
+        "adaptiveTriggers": "在游戏选项下。"
       },
       "featureNoteLinks": {}
     },
@@ -263,8 +263,8 @@
       "hdHapticFeedback": "false",
       "controllerSpeaker": "unknown",
       "featureNotes": {
-        "playstationPrompts": "英文原文：DualShock 4 prompts only",
-        "motionSensors": "英文原文：模式：镜头控制；Motion Sensor Aim can be enabled via Options > Controller > Current Controls presets and select \"Keyboard & Mouse + DualSense / DUALSHOCK 4 + motion sensor aim\"",
+        "playstationPrompts": "仅 DualShock 4 提示",
+        "motionSensors": "模式：镜头控制；体感目标可以通过选项 > 控制器 > 当前控制预设启用，然后选择“键盘和鼠标 + DualSense / DUALSHOCK 4 + 体感目标”",
         "hapticFeedback": "基本的震动"
       },
       "featureNoteLinks": {}
@@ -1755,7 +1755,7 @@
       "featureNotes": {
         "motionSensors": "模式：镜头控制；标记为体感功能行为（在控制器 > 控制器下）。可以在体感功能行为菜单（控制器 > 瞄准下）中进行各种调整。",
         "adaptiveTriggers": "模式：有线（USB）；可以使用“扳机效果”选项（在“控制器”>“控制器”下）进行调整，并提供“关闭”、“武器火力阈值”和“完整触觉反馈”选项。",
-        "hapticFeedback": "英文原文：During a slide, the left side clearly vibrates more than the right, and no audio signal was observed."
+        "hapticFeedback": "在滑动过程中，左侧明显比右侧振动更多，并且没有观察到音频信号。"
       },
       "featureNoteLinks": {}
     },
@@ -1915,7 +1915,7 @@
       "hdHapticFeedback": "true",
       "controllerSpeaker": "true",
       "featureNotes": {
-        "controllerSpeaker": "英文原文：Also supports built-in speaker for sound effects."
+        "controllerSpeaker": "还支持内置扬声器的音效。"
       },
       "featureNoteLinks": {}
     },
@@ -2019,10 +2019,10 @@
       "hdHapticFeedback": "true",
       "controllerSpeaker": "limited",
       "featureNotes": {
-        "lightBar": "英文原文：Lightbar is active in both gameplay and cutscenes, but will be turned off (or set to static blue on DualShock 4) if on menus.",
-        "adaptiveTriggers": "英文原文：As a toggle under Gameplay>Controller options.",
-        "hapticFeedback": "英文原文：As a slider from 0-100, under Gameplay>Controller options.",
-        "controllerSpeaker": "英文原文：Rumble isn't supported on DualSense under Bluetooth connectivity. Speakers is supported (DualShock 4/DualSense, USB only), typically for radio comms.；Effects, speech, music, and controller speaker volume."
+        "lightBar": "灯条在游戏和过场动画中均处于活动状态，但如果在菜单上，则会关闭（或在 DualShock 4 上设置为静态蓝色）。",
+        "adaptiveTriggers": "作为游戏>控制器选项下的切换。",
+        "hapticFeedback": "作为 0-100 之间的滑块，位于游戏 > 控制器选项下。",
+        "controllerSpeaker": "蓝牙连接下的 DualSense 不支持 Rumble。支持扬声器（DualShock 4/DualSense，仅限 USB），通常用于无线电通信；效果、语音、音乐和控制器扬声器音量。"
       },
       "featureNoteLinks": {}
     },
@@ -4106,8 +4106,8 @@
       "hdHapticFeedback": "unknown",
       "controllerSpeaker": "unknown",
       "featureNotes": {
-        "motionSensors": "英文原文：模式：镜头控制；Motion Sensor Aiming function only available on the Steam version",
-        "adaptiveTriggers": "英文原文：Can be disabled under Controls, Controller, Adaptive Triggers."
+        "motionSensors": "模式：镜头控制；体感瞄准功能仅在 Steam 版本上可用",
+        "adaptiveTriggers": "可以在控制、控制器、自适应扳机下禁用。"
       },
       "featureNoteLinks": {
         "motionSensors": [
@@ -4430,7 +4430,7 @@
         "motionSensors": "模式：镜头控制",
         "adaptiveTriggers": "模式：有线（USB）",
         "hapticFeedback": "仅限有线连接。",
-        "controllerSpeaker": "英文原文：Dialogue, Music, SFX, Controller Speaker Volume sliders from 0 to 10."
+        "controllerSpeaker": "对话、音乐、SFX、控制器扬声器音量滑块从 0 到 10。"
       },
       "featureNoteLinks": {}
     },
@@ -6314,7 +6314,7 @@
       "hdHapticFeedback": "unknown",
       "controllerSpeaker": "unknown",
       "featureNotes": {
-        "hapticFeedback": "英文原文：only some abilities and menu actions"
+        "hapticFeedback": "只有一些能力和菜单操作"
       },
       "featureNoteLinks": {}
     },
@@ -6809,7 +6809,7 @@
       "hdHapticFeedback": "unknown",
       "controllerSpeaker": "unknown",
       "featureNotes": {
-        "playstationPrompts": "英文原文：DualSense prompts only. when using DualShock 4 controller and while in-game: it'll use Xbox prompts only.",
+        "playstationPrompts": "仅 DualSense 按键提示。使用 DualShock 4 控制器以及在游戏中时：它将仅使用 Xbox 提示。",
         "motionSensors": "模式：镜头控制；陀螺仪瞄准仅在 5 月 23 日更新 DualSense 时添加"
       },
       "featureNoteLinks": {}
@@ -6862,9 +6862,9 @@
       "hdHapticFeedback": "false",
       "controllerSpeaker": "unknown",
       "featureNotes": {
-        "playstationPrompts": "英文原文：\"Type 2\" can be selected via \"Button Icon Type\" under Options > Gameplay.",
-        "adaptiveTriggers": "英文原文：Use the Onimusha DualSense mod.",
-        "hapticFeedback": "英文原文：Use the Onimusha DualSense mod."
+        "playstationPrompts": "可以通过“选项”>“游戏”下的“按键图标类型”选择“类型 2”。",
+        "adaptiveTriggers": "使用 Onimusha DualSense 模组。",
+        "hapticFeedback": "使用 Onimusha DualSense 模组。"
       },
       "featureNoteLinks": {
         "adaptiveTriggers": [
@@ -6974,10 +6974,10 @@
       "hdHapticFeedback": "true",
       "controllerSpeaker": "limited",
       "featureNotes": {
-        "playstationPrompts": "英文原文：Button prompt is listed as PlayStation, but it'll use DualShock 4 prompts.",
-        "motionSensors": "英文原文：模式：镜头控制、cursor；Added in Release 1.0.4, Motion Sensor is accessible via PC Options > Accessibility > Gyro, can choose Camera or Flashlight.",
-        "hapticFeedback": "英文原文：setting Rumble Mode to Enhanced will enable DualSense's Haptic Feedback . Disabled by default.",
-        "controllerSpeaker": "英文原文：Added in Release 1.0.2, Controller Speaker (USB only) can be optionally enabled for Lisa's Cries to be heard via the Controller's Speakers.；setting Rumble Mode to Enhanced will enable DualSense's Haptic Feedback . Disabled by default.；only one Master Volume and Controller Speaker (PlayStation controller speaker only)"
+        "playstationPrompts": "按键提示被列为 PlayStation，但它将使用 DualShock 4 提示。",
+        "motionSensors": "模式：镜头控制、cursor；1.0.4版中添加，体感可通过电脑选项>辅助功能>陀螺仪访问，可以选择相机或手电筒。",
+        "hapticFeedback": "将震动模式设置为增强将启用 DualSense 的触觉反馈。默认禁用。",
+        "controllerSpeaker": "在版本 1.0.2 中添加，可以选择启用控制器扬声器（仅限 USB），以便通过控制器的扬声器听到丽莎的哭声。将震动模式设置为增强将启用 DualSense 的触觉反馈。默认禁用；只有一个主音量和控制器扬声器（仅限 PlayStation 控制器扬声器）"
       },
       "featureNoteLinks": {
         "hapticFeedback": [
@@ -7140,7 +7140,7 @@
       "controllerSpeaker": "true",
       "featureNotes": {
         "adaptiveTriggers": "模式：有线",
-        "controllerSpeaker": "英文原文：Music, SFX, Dialogue, Ambient Sound, Controller Speaker Volume sliders. The Weapon Clash Tone/Intensity can be separately adjusted."
+        "controllerSpeaker": "音乐、SFX、对话、环境声、控制器扬声器音量滑块。武器碰撞音/强度可以单独调整。"
       },
       "featureNoteLinks": {}
     },
@@ -7427,9 +7427,9 @@
       "hdHapticFeedback": "false",
       "controllerSpeaker": "true",
       "featureNotes": {
-        "playstationPrompts": "英文原文：DualSense prompts are displayed when using a DualShock 4 controller.",
-        "lightBar": "英文原文：Only player light is used. Light bar remains off.",
-        "controllerSpeaker": "英文原文：Supports controller speaker, used for playing character specific and collectables SFX."
+        "playstationPrompts": "使用 DualShock 4 控制器时会显示 DualSense 按键提示。",
+        "lightBar": "仅使用播放器灯。灯条保持关闭状态。",
+        "controllerSpeaker": "支持控制器扬声器，用于播放特定角色和收藏品的 SFX。"
       },
       "featureNoteLinks": {}
     },
@@ -7588,7 +7588,7 @@
         "playstationPrompts": "DS4、DS",
         "adaptiveTriggers": "战斗中使用抓钩时生效。",
         "hapticFeedback": "标注为“震动”，可选关闭、低、正常。",
-        "controllerSpeaker": "英文原文：Dialogue, Music, SFX, Controller Speaker, Ambient, Menu volume sliders. 100% default."
+        "controllerSpeaker": "对话、音乐、SFX、控制器扬声器、环境、菜单音量滑块。 100%默认。"
       },
       "featureNoteLinks": {}
     },
@@ -7642,7 +7642,7 @@
       "hdHapticFeedback": "true",
       "controllerSpeaker": "unknown",
       "featureNotes": {
-        "motionSensors": "英文原文：模式：镜头控制；See neolud's Native Gyro and Flick Stick.",
+        "motionSensors": "模式：镜头控制；请参阅 neolud 的 Native Gyro 和 Flick Stick。",
         "adaptiveTriggers": "模式：有线（USB）",
         "hapticFeedback": "仅限有线连接。"
       },
@@ -8556,8 +8556,8 @@
       "hdHapticFeedback": "unknown",
       "controllerSpeaker": "unknown",
       "featureNotes": {
-        "motionSensors": "英文原文：模式：镜头控制、Cursor、手势；Extensive use of Motion Controls features, such as Map Camera tilt, CRTV Signal tuning , and Gyro Aiming support. Motion Controls function can be disable within Control Options",
-        "lightBar": "英文原文：Turns red when in Otherworld."
+        "motionSensors": "模式：镜头控制、Cursor、手势；广泛使用运动控制功能，例如地图相机倾斜、CRTV 信号调整和陀螺仪瞄准支持。可以在控制选项中禁用运动控制功能",
+        "lightBar": "在异界时变红。"
       },
       "featureNoteLinks": {}
     },
@@ -8952,7 +8952,7 @@
       "controllerSpeaker": "unknown",
       "featureNotes": {
         "playstationPrompts": "仅 DualSense 按键提示",
-        "motionSensors": "英文原文：模式：镜头控制；DualSense Controllers only",
+        "motionSensors": "模式：镜头控制；仅限 DualSense 控制器",
         "adaptiveTriggers": "模式：有线（USB）、无线（蓝牙）",
         "hapticFeedback": "仅限有线连接。如果通过蓝牙连接，将恢复普通震动。"
       },
@@ -9006,7 +9006,7 @@
       "hdHapticFeedback": "unknown",
       "controllerSpeaker": "unknown",
       "featureNotes": {
-        "adaptiveTriggers": "英文原文：模式：有线；Toggle under Controls, Adaptive Triggers."
+        "adaptiveTriggers": "模式：有线；在“控件”、“自适应扳机”下切换。"
       },
       "featureNoteLinks": {}
     },
@@ -10068,7 +10068,7 @@
       "featureNotes": {
         "lightBar": "主菜单为蓝色，游戏玩法为绿色，游戏结束为红色。",
         "adaptiveTriggers": "模式：有线（USB）；添加到下一代（补丁 4.0）更新中。",
-        "hapticFeedback": "英文原文：Added in the Remastered update."
+        "hapticFeedback": "添加到重制版更新中。"
       },
       "featureNoteLinks": {}
     },
@@ -10628,8 +10628,8 @@
       "controllerSpeaker": "unknown",
       "featureNotes": {
         "playstationPrompts": "当设置为“自动检测”时，当 DualShock 4、DualSense 或 DualSense Edge 通过 USB 本机连接以及通过启用 Steam Input的蓝牙连接时，它将自动切换到 DualShock 4 提示。",
-        "motionSensors": "英文原文：模式：镜头控制；Added in Update 42.",
-        "lightBar": "英文原文：Reacts to the damage received.",
+        "motionSensors": "模式：镜头控制；在更新 42 中添加。",
+        "lightBar": "对受到的伤害做出反应。",
         "adaptiveTriggers": "模式：有线（USB）、无线（蓝牙）；在更新 34 中添加。",
         "hapticFeedback": "游戏使用常规的震动。"
       },
